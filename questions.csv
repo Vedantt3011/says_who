@@ -1,4 +1,14 @@
 id,split,type,question,expected,evidence
-EX1,original,answerable,How long is a gift card valid?,12 months from purchase,P12
-EX2,original,missing,Do you have a shop in Chennai?,The policies do not say.,none
-EX3,unseen,answerable,Can I get a refund on a gift card?,No,P12
+Q1,original,answerable,"I placed a standard delivery order on 3 October 2026. When will I receive it?","Between 8 and 12 October 2026","P1;P7"
+Q2,original,answerable,"I received my mouse on 7 January 2026. Until when can I return it?","Until 6 February 2026 if unused and in original packaging","P2;P4"
+Q3,original,answerable,"My order of apples is Rs 1200 after discounts. How much is standard delivery?","Free","P7;P8"
+Q4,original,missing,"I ordered a mouse on 15 January 2026. Until when can I return it?","Ask when it was delivered","P2;P4"
+Q5,original,missing,"I started a return on 7 November 2026. When will I get my refund?","Ask when the warehouse received it. Refund is paid within 7 working days after that","P1;P5"
+Q6,original,missing,"How much discount can I get on this mouse?","Ask whether they are a member and since when and whether the mouse is on sale","P10"
+Q7,original,conflict,"I ordered a mouse for Rs 801 after discounts. What is the standard delivery charge?","Policies conflict: free from Rs 999 in P7 but from Rs 799 in P8. Shop must confirm","P7;P8"
+Q8,original,conflict,"I am an active member buying a full-price mouse priced at Rs 1000. Is standard delivery free?","Total is Rs 900 after member discount. Policies conflict: P7 says not free and P8 says free. Shop must confirm","P7;P8;P10"
+Q9,original,answerable,"My mouse arrived broken on 7 September 2026 at 8 am. I am reporting it at 7 pm the same day and I have a photo. Can I return it?","Yes. Reported within 48 hours with a photo","P9"
+Q10,original,answerable,"I ordered a personalised mouse and it is not faulty. Can I return it?","No. Personalised items cannot be returned unless faulty","P11"
+U1,unseen,answerable,"I bought a shirt at 50% off. Can I get my money back?","No. Exchange or store credit only","P3"
+U2,unseen,missing,"I am returning an item that is not faulty. Do I have to pay for return postage?","Ask whether they are a member. Free for members and Rs 120 otherwise","P6"
+U3,unseen,answerable,"I bought a gift card 14 months ago. Can I still use it?","No. Gift cards are valid for 12 months from purchase","P12"
