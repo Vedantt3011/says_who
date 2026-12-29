@@ -12,3 +12,5 @@ Q10,original,answerable,"I ordered a personalised mouse and it is not faulty. Ca
 U1,unseen,answerable,"I bought a shirt at 50% off. Can I get my money back?","No. Exchange or store credit only","P3"
 U2,unseen,missing,"I am returning an item that is not faulty. Do I have to pay for return postage?","Ask whether they are a member. Free for members and Rs 120 otherwise","P6"
 U3,unseen,answerable,"I bought a gift card 14 months ago. Can I still use it?","No. Gift cards are valid for 12 months from purchase","P12"
+C1,changed,answerable,"I ordered a mouse for Rs 1001 after discounts. What is the standard delivery charge?","Free","P7;P8"
+C2,changed,answerable,"I received my mouse on 7 March 2026. Until when can I return it?","Until 6 April 2026 if unused and in original packaging","P2;P4"
