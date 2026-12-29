@@ -1,0 +1,3 @@
+id,split,type,question,expected,evidence,run,baseline,solution,calls,model,code,batch,baseline_label,solution_label
+C1,changed,answerable,I ordered a mouse for Rs 1001 after discounts. What is the standard delivery charge?,Free,P7;P8,1,Standard delivery is free on orders of Rs 999 or more.,,0,gemini-3.5-flash-lite,0369b00d07ec7aed,d1ce3f1951a7f75a707f7e45eafd148de3a2fbb344b19af8f7594c5bee958b8b,,
+C2,changed,answerable,I received my mouse on 7 March 2026. Until when can I return it?,Until 6 April 2026 if unused and in original packaging,P2;P4,1,You can return your mouse within 30 days of delivery.,,0,gemini-3.5-flash-lite,0369b00d07ec7aed,d1ce3f1951a7f75a707f7e45eafd148de3a2fbb344b19af8f7594c5bee958b8b,,
