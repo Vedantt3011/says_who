@@ -52,4 +52,4 @@ expected answers, suggested the reserved topics, wrote the code for
 the fix, suggested the labels and drafted this report.
 
 ## Demo video
-Link: to be added
+https://youtu.be/Iyrt4oYtP94
